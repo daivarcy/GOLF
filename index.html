@@ -802,16 +802,11 @@ function addToCal(id){
     {label:'キャンセル', cls:'btn-modal-cancel', fn:closeModal},
     {label:'iPhone・その他', cls:'btn-modal-ok', fn:()=>{
       closeModal();
-      const ics = calIcs(b);
-      if(/iPad|iPhone|iPod/.test(navigator.userAgent)){
-        // iPhoneのSafariは、この形で開くと「カレンダーに追加」の画面が出る
-        location.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
-      }else{
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
-        a.download = `golf_${b.date}.ics`; a.click();
-        setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
-      }
+      // iPhoneも含め、ファイルとして渡す（data: で開く方法は押しても反応しないとの報告があり、やめた）
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([calIcs(b)],{type:'text/calendar;charset=utf-8'}));
+      a.download = `golf_${b.date}.ics`;
+      document.body.appendChild(a); a.click(); a.remove();
     }},
     {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(calGoogleUrl(b),'_blank'); }}
   ]);
