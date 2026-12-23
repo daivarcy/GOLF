@@ -755,11 +755,66 @@ function bkCardHtml(b, showActions=false){
     <div class="bk-members">${all.join('・')}（${all.length}名）</div>
     <div class="bk-booker">予約者：${b.booker}　<span style="color:#888;font-size:11px">${golfCourse}</span></div>
     ${b.note?`<div class="bk-note">${b.note}</div>`:''}
-    ${showActions?`<div class="bk-actions">
-      <button class="btn-sm" onclick="showForm('${b.id}')">編集</button>
-      <button class="btn-sm danger" onclick="deleteBk('${b.id}')">削除</button>
-    </div>`:''}
+    <div class="bk-actions">
+      <button class="btn-sm" onclick="addToCal('${b.id}')">📅 カレンダーに追加</button>
+      ${showActions?`<button class="btn-sm" onclick="showForm('${b.id}')">編集</button>
+      <button class="btn-sm danger" onclick="deleteBk('${b.id}')">削除</button>`:''}
+    </div>
   </div>`;
+}
+
+// ══════════════════════════════════════
+//  カレンダーに追加（アプリ→各自のカレンダー・一方向）
+// ══════════════════════════════════════
+// shortcut: 追加した後の変更・取消はカレンダーに伝わらない。自動で追従させるなら購読URL(ICS配信)に替える
+const CAL_HOURS = 5; // 1ラウンドの目安
+function calEvent(b){
+  const [y,m,d] = b.date.split('-').map(Number);
+  // 日本時間(UTC+9・夏時間なし)をUTCにして渡す
+  const st = Date.UTC(y, m-1, d, Number(b.hour)-9, Number(b.min));
+  const z = t => new Date(t).toISOString().replace(/[-:]|\.\d{3}/g,'');
+  const all = [b.booker,...(Array.isArray(b.members)?b.members:[])];
+  const gc = b.golfCourse || '東名厚木CC';
+  return {
+    start: z(st), end: z(st + CAL_HOURS*3600000),
+    title: `ゴルフ ${gc}`, loc: gc,
+    desc: [`${b.course} ${b.type}`, `メンバー：${all.join('・')}（${all.length}名）`, `予約者：${b.booker}`, b.note].filter(Boolean).join('\n')
+  };
+}
+function calIcs(b){
+  const e = calEvent(b);
+  const esc = t => String(t).replace(/\\/g,'\\\\').replace(/([,;])/g,'\\$1').replace(/\r?\n/g,'\\n');
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//golf-yoyaku//JP','BEGIN:VEVENT',
+    `UID:${b.id}@golf-yoyaku`, // 同じ予約を入れ直したとき、二重にならず上書きされるよう固定
+    `DTSTAMP:${e.start}`, `DTSTART:${e.start}`, `DTEND:${e.end}`,
+    `SUMMARY:${esc(e.title)}`, `LOCATION:${esc(e.loc)}`, `DESCRIPTION:${esc(e.desc)}`,
+    'END:VEVENT','END:VCALENDAR'].join('\r\n');
+}
+function calGoogleUrl(b){
+  const e = calEvent(b);
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&' + new URLSearchParams({
+    text:e.title, dates:`${e.start}/${e.end}`, location:e.loc, details:e.desc });
+}
+function addToCal(id){
+  const b = D.bookings.find(x=>String(x.id)===String(id));
+  if(!b) return;
+  showModal('カレンダーに追加', `${dispDate(b.date)} ${b.hour}:${b.min} の予約を、どのカレンダーに入れますか？`, [
+    {label:'キャンセル', cls:'btn-modal-cancel', fn:closeModal},
+    {label:'iPhone・その他', cls:'btn-modal-ok', fn:()=>{
+      closeModal();
+      const ics = calIcs(b);
+      if(/iPad|iPhone|iPod/.test(navigator.userAgent)){
+        // iPhoneのSafariは、この形で開くと「カレンダーに追加」の画面が出る
+        location.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+      }else{
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+        a.download = `golf_${b.date}.ics`; a.click();
+        setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+      }
+    }},
+    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(calGoogleUrl(b),'_blank'); }}
+  ]);
 }
 
 // ══════════════════════════════════════
