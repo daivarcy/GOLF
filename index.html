@@ -314,7 +314,7 @@ body{font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;
     <div class="list-body" id="tel-body"></div>
   </div>
 
-  <!-- 土日の空き時間（2時間おきに更新される slots.json を読むだけ） -->
+  <!-- 空き時間（3月までは土日だけの slots.json、4月以降は平日も入る slots_mypgm.json を読むだけ） -->
   <div class="screen" id="sc-aki">
     <div class="date-range-bar">
       <label>表示期間</label>
@@ -922,14 +922,14 @@ function drawAki(){
     (!dayF.length || dayF.includes(isWe(x.date)?'土日':'平日')) && (!crsF.length || crsF.includes(x.start)));
   const days = {};
   slots.forEach(x => ((days[x.date] ??= {})[x.start] ??= []).push(x));
-  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 土日の空き（15時以降・ハーフを除く）<br>3月まで：${when(d)}<br>4月以降：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。</div>`;
+  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 空き（15時以降・ハーフを除く）<br>3月まで（土日だけ）：${when(d)}<br>4月以降（平日も）：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。</div>`;
   if(!slots.length){ body.innerHTML = head + msg('この条件の空きはありません'); return; }
   body.innerHTML = head + Object.keys(days).sort().map(date => {
     const prices = Object.values(days[date]).flat().map(x=>x.price).filter(Boolean);
     return `<div class="list-date-hd">${dispDate(date)}${prices.length?`　${Math.min(...prices).toLocaleString()}円〜`:''}</div><div class="bk-card">
       ${Object.keys(days[date]).sort().map(c=>`<div style="display:flex;gap:8px;margin:3px 0;font-size:14px">
         <b style="min-width:48px">${c.replace(/[<>&]/g,'')}</b>
-        <span>${days[date][c].map(x=>x.time.replace(/^0/,'')+(now-new Date(x.first_seen)<24*3600e3?' <span style="background:#ef4444;color:#fff;font-size:10px;padding:1px 5px;border-radius:8px">NEW</span>':'')).join('　')}</span>
+        <span>${days[date][c].map(x=>x.time.replace(/^0/,'')+(isWe(date)&&now-new Date(x.first_seen)<24*3600e3?' <span style="background:#ef4444;color:#fff;font-size:10px;padding:1px 5px;border-radius:8px">NEW</span>':'')).join('　')}</span>
       </div>`).join('')}
     </div>`; }).join('');
 }
