@@ -873,21 +873,22 @@ function telEvent(t){
     desc:'電話予約 TEL '+TEL_NO+'\nプレー日：'+t.plays.map(dispDate).join('、') };
 }
 const AKI_URL = 'https://raw.githubusercontent.com/daivarcy/GOLF/data/slots.json';
-const AKI_LINK = 'https://booking.pacificgolf.co.jp/?p=guide.coursecalendar&cc_id=68';
 async function renderAki(){
   const body = document.getElementById('aki-body');
   const msg = t => `<div style="padding:32px;text-align:center;color:#888;font-size:14px">${t}</div>`;
   body.innerHTML = msg('読み込み中…');
-  let d;
-  try{ const r = await fetch(AKI_URL, {cache:'no-store'}); if(!r.ok) throw 0; d = await r.json(); }
-  catch{ body.innerHTML = msg('空き時間を読み込めませんでした'); return; }
-  const at = new Date(d.fetched_at), now = Date.now();
-  const stale = now - at > 5*3600e3 ? '<span style="color:#ef4444">（更新が止まっています）</span>' : '';
-  const link = `<a href="${AKI_LINK}" target="_blank" rel="noopener" class="btn-add-day" style="display:block;text-align:center;text-decoration:none;margin:8px 0">予約ページを開く</a>`;
+  // 3月まで(slots.json)と4月以降(slots_mypgm.json)を1つの一覧にまとめる。片方が読めなくても、読めた方だけ出す
+  const get = async u => { try{ const r = await fetch(u, {cache:'no-store'}); return r.ok ? await r.json() : null; }catch{ return null; } };
+  const [d, d2] = await Promise.all([get(AKI_URL), get(AKI_URL.replace('slots.json','slots_mypgm.json'))]);
+  if(!d && !d2){ body.innerHTML = msg('空き時間を読み込めませんでした'); return; }
+  const now = Date.now();
+  const when = x => { if(!x) return '読めていません'; const a = new Date(x.fetched_at);
+    return `${a.getMonth()+1}月${a.getDate()}日 ${a.getHours()}:${pad(a.getMinutes())} 時点` + (now - a > 5*3600e3 ? '<span style="color:#ef4444">（更新が止まっています）</span>' : ''); };
+  const slots = [...(d?.slots||[]), ...(d2?.slots||[])];
   const days = {};
-  d.slots.forEach(x => ((days[x.date] ??= {})[x.start] ??= []).push(x));
-  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${d.golf_course.replace(/[<>&]/g,'')} 土日の空き（15時以降・ハーフを除く）<br>${at.getMonth()+1}月${at.getDate()}日 ${at.getHours()}:${pad(at.getMinutes())} 時点${stale}。料金はビジター向けの一番安いプランの総額です。</div>`;
-  if(!d.slots.length){ body.innerHTML = head + msg('いま、土日の空きはありません') + link; return; }
+  slots.forEach(x => ((days[x.date] ??= {})[x.start] ??= []).push(x));
+  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 土日の空き（15時以降・ハーフを除く）<br>3月まで：${when(d)}<br>4月以降：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。</div>`;
+  if(!slots.length){ body.innerHTML = head + msg('いま、土日の空きはありません'); return; }
   body.innerHTML = head + Object.keys(days).sort().map(date => {
     const prices = Object.values(days[date]).flat().map(x=>x.price).filter(Boolean);
     return `<div class="bk-card">
@@ -896,7 +897,7 @@ async function renderAki(){
         <b style="min-width:48px">${c.replace(/[<>&]/g,'')}</b>
         <span>${days[date][c].map(x=>x.time.replace(/^0/,'')+(now-new Date(x.first_seen)<24*3600e3?' <span style="background:#ef4444;color:#fff;font-size:10px;padding:1px 5px;border-radius:8px">NEW</span>':'')).join('　')}</span>
       </div>`).join('')}
-    </div>`; }).join('') + link;
+    </div>`; }).join('');
 }
 const TEL_NO = '046-281-2121'; // 予約の連絡先
 let HOLIDAYS = null, telList = [];
