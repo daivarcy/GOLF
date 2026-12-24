@@ -769,7 +769,7 @@ function bkCardHtml(b, showActions=false){
     <div class="bk-booker">予約者：${b.booker}　<span style="color:#888;font-size:11px">${golfCourse}</span></div>
     ${b.note?`<div class="bk-note">${b.note}</div>`:''}
     <div class="bk-actions">
-      <button class="btn-sm" onclick="addToCal('${b.id}')">📅 カレンダーに追加</button>
+      <button class="btn-sm" onclick="addToCal('${b.id}')">${calDone.has(calEvent(b).key)?'✓ カレンダー追加済み':'📅 カレンダーに追加'}</button>
       ${showActions?`<button class="btn-sm" onclick="showForm('${b.id}')">編集</button>
       <button class="btn-sm danger" onclick="deleteBk('${b.id}')">削除</button>`:''}
     </div>
@@ -781,6 +781,17 @@ function bkCardHtml(b, showActions=false){
 // ══════════════════════════════════════
 // shortcut: 追加した後の変更・取消はカレンダーに伝わらない。自動で追従させるなら購読URL(ICS配信)に替える
 const CAL_HOURS = 5; // 1ラウンドの目安
+// カレンダーに追加済みの予定（この端末のブラウザに覚える）。
+// shortcut: ボタンを押した時点で追加済みにする（実際にカレンダーへ入ったかは分からない）。戻す操作を各画面に置く
+const calDone = new Set(JSON.parse(localStorage.getItem('golf_cal_done')||'[]'));
+function setCalDone(keys, on=true){
+  keys.forEach(k=> on ? calDone.add(k) : calDone.delete(k));
+  localStorage.setItem('golf_cal_done', JSON.stringify([...calDone]));
+  renderDayPanel();
+  if(curTab==='list') renderList();
+  if(curTab==='my')   renderMy();
+  if(curTab==='tel')  renderTel();
+}
 function calEvent(b){
   const [y,m,d] = b.date.split('-').map(Number);
   // 日本時間(UTC+9・夏時間なし)をUTCにして渡す
@@ -790,7 +801,7 @@ function calEvent(b){
   const gc = b.golfCourse || '東名厚木CC';
   return {
     start: z(st), end: z(st + CAL_HOURS*3600000),
-    uid: b.id, title: `ゴルフ ${gc}`, loc: gc,
+    uid: b.id, key: `${b.id}|${b.date}|${b.hour}:${b.min}`, title: `ゴルフ ${gc}`, loc: gc,
     desc: [`${b.course} ${b.type}`, `メンバー：${all.join('・')}（${all.length}名）`, `予約者：${b.booker}`, b.note].filter(Boolean).join('\n')
   };
 }
@@ -823,8 +834,8 @@ function addToCal(id){
 // どのカレンダーに入れるかを選ぶ画面（予約・電話予約日で共通）
 function calChoice(what, e, fileName){
   showModal('カレンダーに追加', `${what}を、どのカレンダーに入れますか？`, [
-    {label:'iPhone・その他', cls:'btn-modal-ok', fn:()=>{ closeModal(); downloadIcs([e], fileName); }},
-    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(googleUrlOf(e),'_blank'); }},
+    {label:'iPhone・その他', cls:'btn-modal-ok', fn:()=>{ closeModal(); downloadIcs([e], fileName); setCalDone([e.key]); }},
+    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(googleUrlOf(e),'_blank'); setCalDone([e.key]); }},
     {label:'キャンセル', cls:'btn-modal-cancel', fn:closeModal}
   ]);
 }
@@ -849,7 +860,7 @@ function telDays(y, m, holidays){
 function telEvent(t){
   const [y,m,d] = t.call.split('-').map(Number);
   const z = (h,mi) => new Date(Date.UTC(y,m-1,d,h-9,mi)).toISOString().replace(/[-:]|\.\d{3}/g,'');
-  return { uid:'tel-'+t.call, start:z(12,55), end:z(13,0), title:'予約日', alarm:true,
+  return { uid:'tel-'+t.call, key:'tel-'+t.call, start:z(12,55), end:z(13,0), title:'予約日', alarm:true,
     desc:'電話予約 TEL '+TEL_NO+'\nプレー日：'+t.plays.map(dispDate).join('、') };
 }
 const TEL_NO = '046-281-2121'; // 予約の連絡先
@@ -866,23 +877,28 @@ async function renderTel(){
   if(!HOLIDAYS) warn = '<div style="padding:8px 16px;color:#ef4444;font-size:12px">祝日の一覧を取得できなかったため、土日だけを出しています</div>';
   const [y,m] = inp.value.split('-').map(Number);
   const hol = HOLIDAYS || {};
-  telList = telDays(y, m, hol).filter(t=>t.call>=todayStr());
-  if(!telList.length){ body.innerHTML = warn+'<div style="padding:32px;text-align:center;color:#888;font-size:14px">この月に電話する日はありません</div>'; return; }
-  body.innerHTML = warn + `<div style="padding:10px 16px;font-size:12px;color:#888">土日祝にプレーする分の、4か月前の電話予約日です。12:55〜13:00 に「予約日」の予定が入ります。1日ずつは右の「📅 追加」（iPhone・Google を選べます）、まとめて入れるなら日を選んで一番下のボタン（iPhone・その他向け。アラーム付き）。予約の電話：<a href="tel:${TEL_NO.replace(/-/g,'')}">${TEL_NO}</a></div>` +
+  const all = telDays(y, m, hol).filter(t=>t.call>=todayStr());
+  telList = all.filter(t=>!calDone.has('tel-'+t.call));
+  const doneN = all.length - telList.length;
+  const back = doneN ? `<div style="padding:8px 16px;font-size:12px;color:#888">追加済み ${doneN}日は外しています。<a href="#" onclick="setCalDone(telDays(${y},${m},HOLIDAYS||{}).map(t=>'tel-'+t.call),false);return false">候補に戻す</a></div>` : '';
+  if(!telList.length){ body.innerHTML = warn+back+`<div style="padding:32px;text-align:center;color:#888;font-size:14px">${doneN?'この月の予約日は、すべて追加済みです':'この月に電話する日はありません'}</div>`; return; }
+  body.innerHTML = warn + `<div style="padding:10px 16px;font-size:12px;color:#888">土日祝にプレーする分の、4か月前の電話予約日です。12:55〜13:00 に「予約日」の予定（アラーム付き）が入ります。入れた日はこの一覧から消えます。予約の電話：<a href="tel:${TEL_NO.replace(/-/g,'')}">${TEL_NO}</a></div>` +
+    `<button class="btn-add-day" style="margin:0 0 8px" onclick="addTelToCal()">📅 チェックした日をまとめて追加</button>` + back +
     telList.map((t,i)=>`<div class="bk-card" style="display:flex;align-items:center;gap:10px">
       <input type="checkbox" class="tel-chk" value="${i}" checked style="width:20px;height:20px">
       <div style="flex:1">
         <div class="bk-time" style="font-size:16px">${dispDate(t.call)} 12:55</div>
         <div class="bk-booker">プレー日：${t.plays.map(p=>dispDate(p)+(hol[p]?`<span style="color:#ef4444">［${hol[p]}］</span>`:'')).join('、')}</div>
       </div>
-      <button class="btn-sm" onclick="calChoice('${dispDate(t.call)} 12:55 の予約日', telEvent(telList[${i}]), 'yoyakubi_${t.call}.ics')">📅 追加</button>
-    </div>`).join('') +
-    `<button class="btn-add-day" style="margin:8px 0 24px" onclick="addTelToCal()">📅 選んだ日をまとめて追加（iPhone・その他）</button>`;
+      <button class="btn-sm" onclick="calChoice('${dispDate(t.call)} 12:55 の予約日', telEvent(telList[${i}]), 'yoyakubi_${t.call}.ics')">1日だけ</button>
+    </div>`).join('');
 }
 function addTelToCal(){
   const sel = [...document.querySelectorAll('.tel-chk:checked')].map(c=>telEvent(telList[c.value]));
   if(!sel.length){ toast('日を選んでください'); return; }
   downloadIcs(sel, `yoyakubi_${document.getElementById('tel-month').value}.ics`);
+  setCalDone(sel.map(e=>e.key));
+  toast('カレンダーに追加済みにしました');
 }
 
 // ══════════════════════════════════════
@@ -1140,6 +1156,12 @@ function renderMySel(){
   if(saved) sel.value = saved;
   renderMy();
 }
+let myTodo = [];
+function addMyToCal(){
+  downloadIcs(myTodo, 'golf_yoyaku.ics');
+  setCalDone(myTodo.map(e=>e.key));
+  toast('カレンダーに追加済みにしました');
+}
 function renderMy(){
   initMyRange();
   const name = document.getElementById('my-sel').value;
@@ -1156,7 +1178,11 @@ function renderMy(){
     body.innerHTML='<div style="padding:32px;text-align:center;color:#888;font-size:14px">この期間の予約はありません</div>';
     return;
   }
-  let html='', last='';
+  myTodo = bks.map(calEvent).filter(e=>!calDone.has(e.key));
+  let html = myTodo.length
+    ? `<button class="btn-add-day" style="margin:8px 0" onclick="addMyToCal()">📅 まだ入れていない${myTodo.length}件をまとめて追加</button>`
+    : '<div style="padding:8px 16px;font-size:12px;color:#888">この期間の予約は、すべてカレンダーに追加済みです</div>';
+  let last='';
   bks.forEach(b=>{
     if(b.date!==last){ html+=`<div class="list-date-hd">${dispDate(b.date)}</div>`; last=b.date; }
     html+=bkCardHtml(b, b.booker===name);
