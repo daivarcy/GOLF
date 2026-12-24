@@ -240,6 +240,9 @@ body{font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;
       <button class="nav-btn" onclick="showTab('tel')">
         <span class="nav-icon">☎️</span>予約日
       </button>
+      <button class="nav-btn" onclick="showTab('aki')">
+        <span class="nav-icon">⛳</span>空き
+      </button>
       <button class="nav-btn" onclick="showTab('master')">
         <span class="nav-icon">⚙️</span>マスタ
       </button>
@@ -309,6 +312,11 @@ body{font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;
       <input type="month" id="tel-month" onchange="renderTel()">
     </div>
     <div class="list-body" id="tel-body"></div>
+  </div>
+
+  <!-- 土日の空き時間（2時間おきに更新される slots.json を読むだけ） -->
+  <div class="screen" id="sc-aki">
+    <div class="list-body" id="aki-body"></div>
   </div>
 
   <!-- MASTER -->
@@ -607,7 +615,7 @@ function showTab(tab){
   prevTab = curTab; curTab = tab;
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('show'));
   document.querySelectorAll('.nav-btn').forEach((b,i)=>
-    b.classList.toggle('active',['cal','list','my','tel','master'][i]===tab));
+    b.classList.toggle('active',['cal','list','my','tel','aki','master'][i]===tab));
   document.getElementById('sc-'+tab).classList.add('show');
   document.getElementById('back-btn').style.display = 'none';
   document.getElementById('main-nav').style.display = 'flex';
@@ -616,6 +624,7 @@ function showTab(tab){
   if(tab==='list')   renderList();
   if(tab==='my')     renderMySel();
   if(tab==='tel')    renderTel();
+  if(tab==='aki')    renderAki();
   if(tab==='master'){ renderMembers(); renderCourses(); renderGolfCourses(); }
 }
 
@@ -862,6 +871,32 @@ function telEvent(t){
   const z = (h,mi) => new Date(Date.UTC(y,m-1,d,h-9,mi)).toISOString().replace(/[-:]|\.\d{3}/g,'');
   return { uid:'tel-'+t.call, key:'tel-'+t.call, start:z(12,55), end:z(13,0), title:'予約日', alarm:true,
     desc:'電話予約 TEL '+TEL_NO+'\nプレー日：'+t.plays.map(dispDate).join('、') };
+}
+const AKI_URL = 'https://raw.githubusercontent.com/daivarcy/GOLF/data/slots.json';
+const AKI_LINK = 'https://booking.pacificgolf.co.jp/?p=guide.coursecalendar&cc_id=68';
+async function renderAki(){
+  const body = document.getElementById('aki-body');
+  const msg = t => `<div style="padding:32px;text-align:center;color:#888;font-size:14px">${t}</div>`;
+  body.innerHTML = msg('読み込み中…');
+  let d;
+  try{ const r = await fetch(AKI_URL, {cache:'no-store'}); if(!r.ok) throw 0; d = await r.json(); }
+  catch{ body.innerHTML = msg('空き時間を読み込めませんでした'); return; }
+  const at = new Date(d.fetched_at), now = Date.now();
+  const stale = now - at > 5*3600e3 ? '<span style="color:#ef4444">（更新が止まっています）</span>' : '';
+  const link = `<a href="${AKI_LINK}" target="_blank" rel="noopener" class="btn-add-day" style="display:block;text-align:center;text-decoration:none;margin:8px 0">予約ページを開く</a>`;
+  const days = {};
+  d.slots.forEach(x => ((days[x.date] ??= {})[x.start] ??= []).push(x));
+  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${d.golf_course.replace(/[<>&]/g,'')} 土日の空き（15時以降・ハーフを除く）<br>${at.getMonth()+1}月${at.getDate()}日 ${at.getHours()}:${pad(at.getMinutes())} 時点${stale}。料金はビジター向けの一番安いプランの総額です。</div>`;
+  if(!d.slots.length){ body.innerHTML = head + msg('いま、土日の空きはありません') + link; return; }
+  body.innerHTML = head + Object.keys(days).sort().map(date => {
+    const prices = Object.values(days[date]).flat().map(x=>x.price).filter(Boolean);
+    return `<div class="bk-card">
+      <div class="bk-time" style="font-size:16px">${dispDate(date)}${prices.length?` <span style="font-size:12px;font-weight:400;color:#888">${Math.min(...prices).toLocaleString()}円〜</span>`:''}</div>
+      ${Object.keys(days[date]).sort().map(c=>`<div style="display:flex;gap:8px;margin-top:6px;font-size:14px">
+        <b style="min-width:48px">${c.replace(/[<>&]/g,'')}</b>
+        <span>${days[date][c].map(x=>x.time.replace(/^0/,'')+(now-new Date(x.first_seen)<24*3600e3?' <span style="background:#ef4444;color:#fff;font-size:10px;padding:1px 5px;border-radius:8px">NEW</span>':'')).join('　')}</span>
+      </div>`).join('')}
+    </div>`; }).join('') + link;
 }
 const TEL_NO = '046-281-2121'; // 予約の連絡先
 let HOLIDAYS = null, telList = [];
