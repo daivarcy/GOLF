@@ -818,13 +818,13 @@ function googleUrlOf(e){
 }
 function addToCal(id){
   const b = D.bookings.find(x=>String(x.id)===String(id));
-  if(!b) return;
-  showModal('カレンダーに追加', `${dispDate(b.date)} ${b.hour}:${b.min} の予約を、どのカレンダーに入れますか？`, [
-    {label:'iPhone・その他', cls:'btn-modal-ok', fn:()=>{
-      closeModal();
-      downloadIcs([calEvent(b)], `golf_${b.date}.ics`);
-    }},
-    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(googleUrlOf(calEvent(b)),'_blank'); }},
+  if(b) calChoice(`${dispDate(b.date)} ${b.hour}:${b.min} の予約`, calEvent(b), `golf_${b.date}.ics`);
+}
+// どのカレンダーに入れるかを選ぶ画面（予約・電話予約日で共通）
+function calChoice(what, e, fileName){
+  showModal('カレンダーに追加', `${what}を、どのカレンダーに入れますか？`, [
+    {label:'iPhone・その他', cls:'btn-modal-ok', fn:()=>{ closeModal(); downloadIcs([e], fileName); }},
+    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(googleUrlOf(e),'_blank'); }},
     {label:'キャンセル', cls:'btn-modal-cancel', fn:closeModal}
   ]);
 }
@@ -868,16 +868,16 @@ async function renderTel(){
   const hol = HOLIDAYS || {};
   telList = telDays(y, m, hol).filter(t=>t.call>=todayStr());
   if(!telList.length){ body.innerHTML = warn+'<div style="padding:32px;text-align:center;color:#888;font-size:14px">この月に電話する日はありません</div>'; return; }
-  body.innerHTML = warn + `<div style="padding:10px 16px;font-size:12px;color:#888">土日祝にプレーする分の、4か月前の電話予約日です。入れたい日を選んで下のボタンを押すと、12:55〜13:00 に「予約日」の予定（アラーム付き）が入ります。予約の電話：<a href="tel:${TEL_NO.replace(/-/g,'')}">${TEL_NO}</a></div>` +
+  body.innerHTML = warn + `<div style="padding:10px 16px;font-size:12px;color:#888">土日祝にプレーする分の、4か月前の電話予約日です。12:55〜13:00 に「予約日」の予定が入ります。1日ずつは右の「📅 追加」（iPhone・Google を選べます）、まとめて入れるなら日を選んで一番下のボタン（iPhone・その他向け。アラーム付き）。予約の電話：<a href="tel:${TEL_NO.replace(/-/g,'')}">${TEL_NO}</a></div>` +
     telList.map((t,i)=>`<div class="bk-card" style="display:flex;align-items:center;gap:10px">
       <input type="checkbox" class="tel-chk" value="${i}" checked style="width:20px;height:20px">
       <div style="flex:1">
         <div class="bk-time" style="font-size:16px">${dispDate(t.call)} 12:55</div>
         <div class="bk-booker">プレー日：${t.plays.map(p=>dispDate(p)+(hol[p]?`<span style="color:#ef4444">［${hol[p]}］</span>`:'')).join('、')}</div>
       </div>
-      <button class="btn-sm" onclick="window.open(googleUrlOf(telEvent(telList[${i}])),'_blank')">Google</button>
+      <button class="btn-sm" onclick="calChoice('${dispDate(t.call)} 12:55 の予約日', telEvent(telList[${i}]), 'yoyakubi_${t.call}.ics')">📅 追加</button>
     </div>`).join('') +
-    `<button class="btn-add-day" style="margin:8px 0 24px" onclick="addTelToCal()">📅 選んだ日をカレンダーに追加</button>`;
+    `<button class="btn-add-day" style="margin:8px 0 24px" onclick="addTelToCal()">📅 選んだ日をまとめて追加（iPhone・その他）</button>`;
 }
 function addTelToCal(){
   const sel = [...document.querySelectorAll('.tel-chk:checked')].map(c=>telEvent(telList[c.value]));
