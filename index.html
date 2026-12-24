@@ -196,13 +196,13 @@ body{font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;
   z-index:200;align-items:flex-end;justify-content:center;padding:0}
 .modal-bg.open{display:flex}
 .modal{background:#fff;border-radius:20px 20px 0 0;width:100%;max-width:480px;
-  padding:24px 20px calc(env(safe-area-inset-bottom,0px)+20px);
+  padding:24px 20px calc(env(safe-area-inset-bottom,0px) + 20px);
   animation:slideUp .25s ease}
 @keyframes slideUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
 .modal-title{font-size:17px;font-weight:600;margin-bottom:8px}
 .modal-body{font-size:14px;color:#666;line-height:1.6;margin-bottom:20px}
-.modal-btns{display:flex;gap:8px}
-.modal-btns button{flex:1;padding:14px;border-radius:10px;font-size:15px;
+.modal-btns{display:flex;gap:8px;flex-wrap:wrap}
+.modal-btns button{flex:1;min-width:120px;white-space:nowrap;padding:14px;border-radius:10px;font-size:15px;
   font-family:inherit;cursor:pointer;font-weight:500}
 .btn-modal-cancel{background:#f5f5f5;border:none;color:#555}
 .btn-modal-ok{background:#1a1a1a;border:none;color:#fff}
@@ -799,7 +799,6 @@ function addToCal(id){
   const b = D.bookings.find(x=>String(x.id)===String(id));
   if(!b) return;
   showModal('カレンダーに追加', `${dispDate(b.date)} ${b.hour}:${b.min} の予約を、どのカレンダーに入れますか？`, [
-    {label:'キャンセル', cls:'btn-modal-cancel', fn:closeModal},
     {label:'iPhone・その他', cls:'btn-modal-ok', fn:()=>{
       closeModal();
       // iPhoneも含め、ファイルとして渡す（data: で開く方法は押しても反応しないとの報告があり、やめた）
@@ -808,7 +807,8 @@ function addToCal(id){
       a.download = `golf_${b.date}.ics`;
       document.body.appendChild(a); a.click(); a.remove();
     }},
-    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(calGoogleUrl(b),'_blank'); }}
+    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(calGoogleUrl(b),'_blank'); }},
+    {label:'キャンセル', cls:'btn-modal-cancel', fn:closeModal}
   ]);
 }
 
