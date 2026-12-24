@@ -910,8 +910,9 @@ function drawAki(){
   const body = document.getElementById('aki-body');
   const msg = t => `<div style="padding:32px;text-align:center;color:#888;font-size:14px">${t}</div>`;
   const now = Date.now();
+  // 夜は更新しないので、午前中は前の晩の分でも「止まっています」にしない
   const when = x => { if(!x) return '読めていません'; const a = new Date(x.fetched_at);
-    return `${a.getMonth()+1}月${a.getDate()}日 ${a.getHours()}:${pad(a.getMinutes())} 時点` + (now - a > 5*3600e3 ? '<span style="color:#ef4444">（更新が止まっています）</span>' : ''); };
+    return `${a.getMonth()+1}月${a.getDate()}日 ${a.getHours()}:${pad(a.getMinutes())} 時点` + (now - a > (new Date().getHours() < 11 ? 16 : 5)*3600e3 ? '<span style="color:#ef4444">（更新が止まっています）</span>' : ''); };
   const on = [...document.querySelectorAll('#aki-row .filter-chip.on')].map(b=>b.dataset.f);
   const dayF = on.filter(f=>f==='土日'||f==='平日'), crsF = on.filter(f=>['OUT','IN','WEST'].includes(f));
   const from = document.getElementById('aki-from').value, to = document.getElementById('aki-to').value;
