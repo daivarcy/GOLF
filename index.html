@@ -237,6 +237,9 @@ body{font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;
       <button class="nav-btn" onclick="showTab('my')">
         <span class="nav-icon">👤</span>マイ予約
       </button>
+      <button class="nav-btn" onclick="showTab('tel')">
+        <span class="nav-icon">☎️</span>予約日
+      </button>
       <button class="nav-btn" onclick="showTab('master')">
         <span class="nav-icon">⚙️</span>マスタ
       </button>
@@ -297,6 +300,15 @@ body{font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;
       <button class="btn-range-reset" onclick="resetMyRange()">今日〜3ヶ月</button>
     </div>
     <div class="list-body" id="my-body"></div>
+  </div>
+
+  <!-- 電話予約日（4か月前の電話予約のリマインダー） -->
+  <div class="screen" id="sc-tel">
+    <div class="date-range-bar">
+      <label>電話する月</label>
+      <input type="month" id="tel-month" onchange="renderTel()">
+    </div>
+    <div class="list-body" id="tel-body"></div>
   </div>
 
   <!-- MASTER -->
@@ -595,7 +607,7 @@ function showTab(tab){
   prevTab = curTab; curTab = tab;
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('show'));
   document.querySelectorAll('.nav-btn').forEach((b,i)=>
-    b.classList.toggle('active',['cal','list','my','master'][i]===tab));
+    b.classList.toggle('active',['cal','list','my','tel','master'][i]===tab));
   document.getElementById('sc-'+tab).classList.add('show');
   document.getElementById('back-btn').style.display = 'none';
   document.getElementById('main-nav').style.display = 'flex';
@@ -603,6 +615,7 @@ function showTab(tab){
   if(tab==='cal')    renderCal();
   if(tab==='list')   renderList();
   if(tab==='my')     renderMySel();
+  if(tab==='tel')    renderTel();
   if(tab==='master'){ renderMembers(); renderCourses(); renderGolfCourses(); }
 }
 
@@ -777,23 +790,31 @@ function calEvent(b){
   const gc = b.golfCourse || '東名厚木CC';
   return {
     start: z(st), end: z(st + CAL_HOURS*3600000),
-    title: `ゴルフ ${gc}`, loc: gc,
+    uid: b.id, title: `ゴルフ ${gc}`, loc: gc,
     desc: [`${b.course} ${b.type}`, `メンバー：${all.join('・')}（${all.length}名）`, `予約者：${b.booker}`, b.note].filter(Boolean).join('\n')
   };
 }
-function calIcs(b){
-  const e = calEvent(b);
+function icsOf(events){
   const esc = t => String(t).replace(/\\/g,'\\\\').replace(/([,;])/g,'\\$1').replace(/\r?\n/g,'\\n');
-  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//golf-yoyaku//JP','BEGIN:VEVENT',
-    `UID:${b.id}@golf-yoyaku`, // 同じ予約を入れ直したとき、二重にならず上書きされるよう固定
-    `DTSTAMP:${e.start}`, `DTSTART:${e.start}`, `DTEND:${e.end}`,
-    `SUMMARY:${esc(e.title)}`, `LOCATION:${esc(e.loc)}`, `DESCRIPTION:${esc(e.desc)}`,
-    'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//golf-yoyaku//JP',
+    ...events.flatMap(e=>['BEGIN:VEVENT',
+      `UID:${e.uid}@golf-yoyaku`, // 同じ予定を入れ直したとき、二重にならず上書きされるよう固定
+      `DTSTAMP:${e.start}`, `DTSTART:${e.start}`, `DTEND:${e.end}`,
+      `SUMMARY:${esc(e.title)}`, `LOCATION:${esc(e.loc||'')}`, `DESCRIPTION:${esc(e.desc)}`,
+      ...(e.alarm?['BEGIN:VALARM','ACTION:DISPLAY',`DESCRIPTION:${esc(e.title)}`,'TRIGGER:PT0M','END:VALARM']:[]),
+      'END:VEVENT']),
+    'END:VCALENDAR'].join('\r\n');
 }
-function calGoogleUrl(b){
-  const e = calEvent(b);
+function downloadIcs(events, name){
+  // iPhoneも含め、ファイルとして渡す（data: で開く方法は押しても反応しないとの報告があり、やめた）
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([icsOf(events)],{type:'text/calendar;charset=utf-8'}));
+  a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+}
+function googleUrlOf(e){
   return 'https://calendar.google.com/calendar/render?action=TEMPLATE&' + new URLSearchParams({
-    text:e.title, dates:`${e.start}/${e.end}`, location:e.loc, details:e.desc });
+    text:e.title, dates:`${e.start}/${e.end}`, location:e.loc||'', details:e.desc });
 }
 function addToCal(id){
   const b = D.bookings.find(x=>String(x.id)===String(id));
@@ -801,15 +822,66 @@ function addToCal(id){
   showModal('カレンダーに追加', `${dispDate(b.date)} ${b.hour}:${b.min} の予約を、どのカレンダーに入れますか？`, [
     {label:'iPhone・その他', cls:'btn-modal-ok', fn:()=>{
       closeModal();
-      // iPhoneも含め、ファイルとして渡す（data: で開く方法は押しても反応しないとの報告があり、やめた）
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([calIcs(b)],{type:'text/calendar;charset=utf-8'}));
-      a.download = `golf_${b.date}.ics`;
-      document.body.appendChild(a); a.click(); a.remove();
+      downloadIcs([calEvent(b)], `golf_${b.date}.ics`);
     }},
-    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(calGoogleUrl(b),'_blank'); }},
+    {label:'Google', cls:'btn-modal-ok', fn:()=>{ closeModal(); window.open(googleUrlOf(calEvent(b)),'_blank'); }},
     {label:'キャンセル', cls:'btn-modal-cancel', fn:closeModal}
   ]);
+}
+
+// ══════════════════════════════════════
+//  電話予約日（プレー日の4か月前・土日祝ぶんだけ）
+// ══════════════════════════════════════
+// 電話する月(y年m月)の各日について、4か月後の同じ日が土日祝なら「電話する日」。
+// 4か月前に同じ日が無い月末(例: 3/31←11/31)は、その月の末日に寄せる
+function telDays(y, m, holidays){
+  const last = new Date(y, m, 0).getDate();
+  const py = new Date(y, m-1+4, 1), days = {};
+  for(let d=1; d<=new Date(py.getFullYear(), py.getMonth()+1, 0).getDate(); d++){
+    const play = fmt(new Date(py.getFullYear(), py.getMonth(), d));
+    const w = new Date(play+'T00:00:00').getDay();
+    if(w!==0 && w!==6 && !holidays[play]) continue;
+    const call = `${y}-${pad(m)}-${pad(Math.min(d,last))}`;
+    (days[call] = days[call] || []).push(play);
+  }
+  return Object.keys(days).sort().map(call=>({call, plays:days[call]}));
+}
+function telEvent(t){
+  const [y,m,d] = t.call.split('-').map(Number);
+  const z = (h,mi) => new Date(Date.UTC(y,m-1,d,h-9,mi)).toISOString().replace(/[-:]|\.\d{3}/g,'');
+  return { uid:'tel-'+t.call, start:z(12,55), end:z(13,0), title:'予約日', alarm:true,
+    desc:'電話予約　プレー日：'+t.plays.map(dispDate).join('、') };
+}
+let HOLIDAYS = null, telList = [];
+async function renderTel(){
+  const inp = document.getElementById('tel-month');
+  if(!inp.value){ const n=new Date(); n.setDate(1); n.setMonth(n.getMonth()+1); inp.value=`${n.getFullYear()}-${pad(n.getMonth()+1)}`; }
+  const body = document.getElementById('tel-body');
+  let warn = '';
+  if(!HOLIDAYS){
+    // shortcut: 祝日は外部の一覧(去年〜来年ぶん)を使う。取れなければ土日だけ。範囲外まで要るなら祝日表を持つ
+    try{ HOLIDAYS = await (await fetch('https://holidays-jp.github.io/api/v1/date.json')).json(); }catch{}
+  }
+  if(!HOLIDAYS) warn = '<div style="padding:8px 16px;color:#ef4444;font-size:12px">祝日の一覧を取得できなかったため、土日だけを出しています</div>';
+  const [y,m] = inp.value.split('-').map(Number);
+  const hol = HOLIDAYS || {};
+  telList = telDays(y, m, hol).filter(t=>t.call>=todayStr());
+  if(!telList.length){ body.innerHTML = warn+'<div style="padding:32px;text-align:center;color:#888;font-size:14px">この月に電話する日はありません</div>'; return; }
+  body.innerHTML = warn + `<div style="padding:10px 16px;font-size:12px;color:#888">土日祝にプレーする分の、4か月前の電話予約日です。入れたい日を選んで下のボタンを押すと、12:55〜13:00 に「予約日」の予定（アラーム付き）が入ります。</div>` +
+    telList.map((t,i)=>`<div class="bk-card" style="display:flex;align-items:center;gap:10px">
+      <input type="checkbox" class="tel-chk" value="${i}" checked style="width:20px;height:20px">
+      <div style="flex:1">
+        <div class="bk-time" style="font-size:16px">${dispDate(t.call)} 12:55</div>
+        <div class="bk-booker">プレー日：${t.plays.map(p=>dispDate(p)+(hol[p]?`<span style="color:#ef4444">［${hol[p]}］</span>`:'')).join('、')}</div>
+      </div>
+      <button class="btn-sm" onclick="window.open(googleUrlOf(telEvent(telList[${i}])),'_blank')">Google</button>
+    </div>`).join('') +
+    `<button class="btn-add-day" style="margin:8px 0 24px" onclick="addTelToCal()">📅 選んだ日をカレンダーに追加</button>`;
+}
+function addTelToCal(){
+  const sel = [...document.querySelectorAll('.tel-chk:checked')].map(c=>telEvent(telList[c.value]));
+  if(!sel.length){ toast('日を選んでください'); return; }
+  downloadIcs(sel, `yoyakubi_${document.getElementById('tel-month').value}.ics`);
 }
 
 // ══════════════════════════════════════
