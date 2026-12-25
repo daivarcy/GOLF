@@ -1,0 +1,7329 @@
+{
+ "golf_course": "東名厚木カントリー倶楽部",
+ "fetched_at": "2026-12-26T04:19:17+09:00",
+ "source": "mypgm",
+ "slots": [
+  {
+   "date": "2027-04-01",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "06:25",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "06:32",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:21",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:28",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:35",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "07:42",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "08:10",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "08:38",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:13",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:27",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:34",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-01",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:14",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:49",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "07:56",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "08:03",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "08:10",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "08:10",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "08:31",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "08:38",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:13",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:27",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-02",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-03",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-04",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:14",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:21",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:28",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:35",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:35",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:03",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:10",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:10",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:17",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:24",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:23",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-05",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:25",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:32",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:21",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:35",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "08:24",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "08:31",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "08:31",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "08:38",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "09:34",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-06",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:21",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:49",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:56",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "07:56",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "08:31",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:34",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:23",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-07",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "06:32",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "07:14",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-08",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "06:32",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:35",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:49",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "07:56",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "08:03",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-09",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-11",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-11",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-11",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-11",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-24T17:51:35+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:25",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:14",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:28",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:35",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:49",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:49",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "07:56",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "08:03",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "08:10",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:13",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:27",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:23",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-12",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:25",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:32",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:28",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:35",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:35",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:42",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:49",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "07:56",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "08:03",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "08:03",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "08:10",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "08:10",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "08:17",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "08:24",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:13",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:27",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:34",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:23",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-13",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:35",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:49",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:56",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "07:56",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "08:03",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "08:03",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "08:10",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-26T04:19:17+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "08:10",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "08:17",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "08:24",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:23",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-14",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:27",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-15",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "07:56",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-16",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:35",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "07:56",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:03",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:10",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:17",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:24",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:31",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "08:38",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:13",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:23",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-19",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:32",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:14",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:21",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:35",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:35",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "07:56",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T10:50:55+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "08:03",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "08:03",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "08:10",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "08:17",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:27",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:34",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-20",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "06:32",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:14",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:21",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:42",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "07:56",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "08:03",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "08:10",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "08:10",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "08:17",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "08:24",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "08:31",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "08:38",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:27",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:34",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:23",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-21",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:25",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:46",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:53",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "06:53",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:14",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:21",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "07:56",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "08:10",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:20",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:02",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-22",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "06:25",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "06:32",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "06:32",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "06:39",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "06:46",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:00",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:00",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:07",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:07",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:14",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:14",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:21",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:28",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:42",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "07:49",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "08:03",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "08:31",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:13",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:13",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:20",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:20",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:27",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:27",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:34",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:34",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:41",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:48",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:55",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:09",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:16",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-23",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T07:58:30+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "06:46",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "06:53",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "07:00",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "07:07",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "07:14",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "07:21",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "07:28",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "07:42",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "07:49",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "08:17",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "08:24",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "08:31",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "08:38",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "09:34",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "09:41",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "09:41",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "09:48",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "09:48",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "09:55",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "09:55",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "10:02",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "10:02",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "10:09",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "10:09",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "10:16",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "10:16",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "10:23",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "10:23",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "12:43",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "12:43",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "12:43",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "12:50",
+   "start": "IN",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "12:50",
+   "start": "OUT",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  },
+  {
+   "date": "2027-04-24",
+   "time": "12:50",
+   "start": "WEST",
+   "price": null,
+   "first_seen": "2026-12-25T15:36:48+09:00"
+  }
+ ]
+}
