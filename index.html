@@ -892,7 +892,7 @@ async function renderAki(){
   AKI = [d, d2];
   const row = document.getElementById('aki-row');
   if(!row.dataset.init){
-    row.innerHTML = ['すべて','土日','平日','OUT','IN','WEST'].map((c,i)=>`<button class="filter-chip${i===0?' on':''}" data-f="${c}" onclick="toggleFilter(this)">${c}</button>`).join('');
+    row.innerHTML = ['すべて','土日','平日','OUT','IN','WEST','通常','0.5R','スルー'].map((c,i)=>`<button class="filter-chip${i===0?' on':''}" data-f="${c}" onclick="toggleFilter(this)">${c}</button>`).join('');
     row.dataset.init = '1';
     document.getElementById('aki-from').value = todayStr(); // 終わりは空＝先の月まで全部
   }
@@ -914,23 +914,28 @@ function drawAki(){
   const when = x => { if(!x) return '読めていません'; const a = new Date(x.fetched_at);
     return `${a.getMonth()+1}月${a.getDate()}日 ${a.getHours()}:${pad(a.getMinutes())} 時点` + (now - a > (new Date().getHours() < 11 ? 16 : 5)*3600e3 ? '<span style="color:#ef4444">（更新が止まっています）</span>' : ''); };
   const on = [...document.querySelectorAll('#aki-row .filter-chip.on')].map(b=>b.dataset.f);
-  const dayF = on.filter(f=>f==='土日'||f==='平日'), crsF = on.filter(f=>['OUT','IN','WEST'].includes(f));
+  const dayF = on.filter(f=>f==='土日'||f==='平日'), crsF = on.filter(f=>['OUT','IN','WEST'].includes(f)), knF = on.filter(f=>['通常','0.5R','スルー'].includes(f));
   const from = document.getElementById('aki-from').value, to = document.getElementById('aki-to').value;
   const isWe = date => [0,6].includes(new Date(date+'T00:00').getDay());
-  // 曜日どうし・コースどうしは「どれか」、曜日とコースは「両方」で絞る
-  const slots = [...(d?.slots||[]), ...(d2?.slots||[])].filter(x =>
+  const KINDS = ['通常','0.5R','スルー'], kindOf = x => KINDS.includes(x.kind) ? x.kind : '通常';
+  // 同じ枠が両方の置き場にある時は1つにまとめる（料金は3月まで側、種類は付いている方を使う）
+  const uniq = new Map();
+  [...(d?.slots||[]), ...(d2?.slots||[])].forEach(x => { const k = x.date+x.start+x.time, o = uniq.get(k);
+    uniq.set(k, o ? {...o, price: o.price||x.price, kind: o.kind||x.kind} : x); });
+  // 曜日どうし・コースどうし・種類どうしは「どれか」、曜日とコースと種類は「全部」で絞る
+  const slots = [...uniq.values()].sort((a,b)=>a.time<b.time?-1:1).filter(x => (!knF.length || knF.includes(kindOf(x))) &&
     (!from || x.date>=from) && (!to || x.date<=to) &&
     (!dayF.length || dayF.includes(isWe(x.date)?'土日':'平日')) && (!crsF.length || crsF.includes(x.start)));
   const days = {};
   slots.forEach(x => ((days[x.date] ??= {})[x.start] ??= []).push(x));
-  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 空き（15時以降・ハーフを除く）<br>3月まで（土日だけ）：${when(d)}<br>4月以降（平日も）：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。</div>`;
+  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 空き（15時以降を除く）<br>3月まで（土日だけ）：${when(d)}<br>4月以降（平日も）：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。<br>印の無い時刻は通常のプレーです。3月までは 0.5R（ハーフ）を載せていません。</div>`;
   if(!slots.length){ body.innerHTML = head + msg('この条件の空きはありません'); return; }
   body.innerHTML = head + Object.keys(days).sort().map(date => {
     const prices = Object.values(days[date]).flat().map(x=>x.price).filter(Boolean);
     return `<div class="list-date-hd">${dispDate(date)}${prices.length?`　${Math.min(...prices).toLocaleString()}円〜`:''}</div><div class="bk-card">
       ${Object.keys(days[date]).sort().map(c=>`<div style="display:flex;gap:8px;margin:3px 0;font-size:14px">
         <b style="min-width:48px">${c.replace(/[<>&]/g,'')}</b>
-        <span>${days[date][c].map(x=>x.time.replace(/^0/,'')+(isWe(date)&&now-new Date(x.first_seen)<24*3600e3?' <span style="background:#ef4444;color:#fff;font-size:10px;padding:1px 5px;border-radius:8px">NEW</span>':'')).join('　')}</span>
+        <span>${days[date][c].map(x=>x.time.replace(/^0/,'')+(kindOf(x)!=='通常'?`<span style="font-size:10px;color:#2563eb;border:1px solid #93c5fd;border-radius:4px;padding:0 3px;margin-left:2px">${kindOf(x)}</span>`:'')+(isWe(date)&&now-new Date(x.first_seen)<24*3600e3?' <span style="background:#ef4444;color:#fff;font-size:10px;padding:1px 5px;border-radius:8px">NEW</span>':'')).join('　')}</span>
       </div>`).join('')}
     </div>`; }).join('');
 }
