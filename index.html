@@ -314,7 +314,7 @@ body{font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;
     <div class="list-body" id="tel-body"></div>
   </div>
 
-  <!-- 空き時間（3月までは土日だけの slots.json、4月以降は平日も入る slots_mypgm.json を読むだけ） -->
+  <!-- 空き時間（3月までは公開ページから読む slots.json、4月以降は会員ページから読む slots_mypgm.json を読むだけ） -->
   <div class="screen" id="sc-aki">
     <div class="date-range-bar">
       <label>表示期間</label>
@@ -928,7 +928,7 @@ function drawAki(){
     (!dayF.length || dayF.includes(isWe(x.date)?'土日':'平日')) && (!crsF.length || crsF.includes(x.start)));
   const days = {};
   slots.forEach(x => ((days[x.date] ??= {})[x.start] ??= []).push(x));
-  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 空き（15時以降を除く）<br>3月まで（土日だけ）：${when(d)}<br>4月以降（平日も）：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。<br>印の無い時刻は通常のプレーです。3月までは 0.5R（ハーフ）を載せていません。</div>`;
+  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 空き（15時以降を除く）<br>3月まで：${when(d)}（平日の分は、半日ほど前の内容のことがあります）<br>4月以降：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。<br>印の無い時刻は通常のプレーです。3月までは 0.5R（ハーフ）を載せていません。</div>`;
   if(!slots.length){ body.innerHTML = head + msg('この条件の空きはありません'); return; }
   body.innerHTML = head + Object.keys(days).sort().map(date => {
     const prices = Object.values(days[date]).flat().map(x=>x.price).filter(Boolean);
