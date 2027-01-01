@@ -911,8 +911,8 @@ function drawAki(){
   const msg = t => `<div style="padding:32px;text-align:center;color:#888;font-size:14px">${t}</div>`;
   const now = Date.now();
   // 夜は更新しないので、午前中は前の晩の分でも「止まっています」にしない
-  const when = x => { if(!x) return '読めていません'; const a = new Date(x.fetched_at);
-    return `${a.getMonth()+1}月${a.getDate()}日 ${a.getHours()}:${pad(a.getMinutes())} 時点` + (now - a > (new Date().getHours() < 11 ? 16 : 5)*3600e3 ? '<span style="color:#ef4444">（更新が止まっています）</span>' : ''); };
+  const when = (x, hours) => { if(!x) return '読めていません'; const a = new Date(x.fetched_at);
+    return `${a.getMonth()+1}月${a.getDate()}日 ${a.getHours()}:${pad(a.getMinutes())} 時点` + (now - a > (hours || (new Date().getHours() < 11 ? 16 : 5))*3600e3 ? '<span style="color:#ef4444">（更新が止まっています）</span>' : ''); };
   const on = [...document.querySelectorAll('#aki-row .filter-chip.on')].map(b=>b.dataset.f);
   const dayF = on.filter(f=>f==='土日'||f==='平日'), crsF = on.filter(f=>['OUT','IN','WEST'].includes(f)), knF = on.filter(f=>['通常','0.5R','スルー'].includes(f));
   const from = document.getElementById('aki-from').value, to = document.getElementById('aki-to').value;
@@ -928,7 +928,7 @@ function drawAki(){
     (!dayF.length || dayF.includes(isWe(x.date)?'土日':'平日')) && (!crsF.length || crsF.includes(x.start)));
   const days = {};
   slots.forEach(x => ((days[x.date] ??= {})[x.start] ??= []).push(x));
-  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 空き（15時以降を除く）<br>3月まで：${when(d)}（平日の分は、半日ほど前の内容のことがあります）<br>4月以降：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。<br>印の無い時刻は通常のプレーです。3月までは 0.5R（ハーフ）を載せていません。</div>`;
+  const head = `<div style="padding:10px 16px;font-size:12px;color:#888">${(d||d2).golf_course.replace(/[<>&]/g,'')} 空き（15時以降を除く）<br>3月まで：${when(d, 30)}（1日1回、昼12時ごろに更新）<br>4月以降：${when(d2)}<br>料金はビジター向けの一番安いプランの総額です（4月以降は料金なし）。<br>印の無い時刻は通常のプレーです。3月までは 0.5R（ハーフ）を載せていません。</div>`;
   if(!slots.length){ body.innerHTML = head + msg('この条件の空きはありません'); return; }
   body.innerHTML = head + Object.keys(days).sort().map(date => {
     const prices = Object.values(days[date]).flat().map(x=>x.price).filter(Boolean);
